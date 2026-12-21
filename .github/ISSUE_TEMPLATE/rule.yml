@@ -1,0 +1,14 @@
+name: New doctor rule
+description: A Webpay mistake the doctor should catch.
+labels: [doctor]
+body:
+  - type: textarea
+    id: mistake
+    attributes:
+      label: The mistake, with a small code sample
+    validations:
+      required: true
+  - type: input
+    id: docs
+    attributes:
+      label: Link to the Transbank documentation that shows the right way
