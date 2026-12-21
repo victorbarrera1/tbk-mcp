@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "tbk-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "Unofficial MCP server for Transbank Webpay Plus: create, commit, refund and debug Chilean card payments from your coding assistant."
 readme = "README.md"
 license = "MIT"
