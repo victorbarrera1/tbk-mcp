@@ -1,0 +1,18 @@
+name: Bug report
+description: A tool returned something wrong, or the doctor missed or invented a problem.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Never paste a production secret key, real card numbers or a buyer's data."
+  - type: textarea
+    id: what
+    attributes:
+      label: What you asked, which tool ran and what came back
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment and versions
+      placeholder: "integration, tbk-mcp 0.1.0, Claude Code"
