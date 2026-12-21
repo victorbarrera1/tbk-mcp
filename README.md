@@ -1,7 +1,7 @@
 # tbk-mcp
 
 [![CI](https://github.com/victorbarrera1/tbk-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/victorbarrera1/tbk-mcp/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.10%E2%80%933.13-blue)
+![Python](https://img.shields.io/badge/python-3.11%E2%80%933.13-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 **An unofficial MCP server for Transbank's Webpay Plus, Chile's most used card payment
@@ -54,7 +54,7 @@ Cursor, Claude Desktop and other clients that use `mcpServers` JSON:
 ```
 
 Or install it as a command: `pip install git+https://github.com/victorbarrera1/tbk-mcp`.
-Needs Python 3.10 or newer. [uv](https://docs.astral.sh/uv/) runs it without installing.
+Needs Python 3.11 or newer (the MCP SDK 2.x requires it). [uv](https://docs.astral.sh/uv/) runs it without installing.
 
 ## What the assistant gets
 
