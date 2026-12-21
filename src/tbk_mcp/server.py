@@ -120,8 +120,10 @@ def build_server() -> MCPServer:
     @mcp.tool(annotations=MONEY_BACK)
     @friendly
     def webpay_refund(token: str, amount: int) -> dict:
-        """Refund all or part of an authorized transaction. Transbank decides whether it is a
-        reversal (no trace for the buyer) or a nullification."""
+        """Refund all or part of an authorized transaction.
+
+        Transbank decides whether it is a reversal (no trace for the buyer) or a nullification.
+        """
         return _client().refund(token, amount)
 
     @mcp.tool(annotations=WRITE)
