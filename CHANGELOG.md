@@ -5,6 +5,12 @@ project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-21
+
+### Fixed
+- Require Python 3.11, as the MCP SDK 2.x does. Installs on 3.10 failed.
+- The first line of the refund tool description was cut mid-sentence.
+
 ## [0.1.0] - 2026-12-21
 
 ### Added
@@ -16,5 +22,6 @@ project uses [Semantic Versioning](https://semver.org/).
 - `tbk-mcp doctor` with rules TBK001 to TBK010, also as an MCP tool.
 - `tbk-mcp pay`, `status` and `commit` commands for quick manual tests.
 
-[Unreleased]: https://github.com/victorbarrera1/tbk-mcp/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/victorbarrera1/tbk-mcp/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/victorbarrera1/tbk-mcp/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/victorbarrera1/tbk-mcp/releases/tag/v0.1.0
