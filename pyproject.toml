@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tbk-mcp"
+version = "0.1.0"
+description = "Unofficial MCP server for Transbank Webpay Plus: create, commit, refund and debug Chilean card payments from your coding assistant."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Víctor Barrera" }]
+keywords = ["mcp", "transbank", "webpay", "chile", "payments", "claude", "codex", "agents"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Natural Language :: Spanish",
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business :: Financial",
+]
+dependencies = ["mcp>=2.4,<3"]
+
+[project.urls]
+Homepage = "https://github.com/victorbarrera1/tbk-mcp"
+Issues = "https://github.com/victorbarrera1/tbk-mcp/issues"
+
+[project.scripts]
+tbk-mcp = "tbk_mcp.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tbk_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501"]
